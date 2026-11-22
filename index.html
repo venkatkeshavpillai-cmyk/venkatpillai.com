@@ -189,6 +189,8 @@ p { margin: 0 0 16px; max-width: 66ch; }
 .articles li { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid var(--rule); }
 .articles li:first-child { padding-top: 0; }
 .articles b { font-weight: 600; }
+.articles b a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.articles b a:hover { text-decoration-color: currentColor; }
 .articles .where { color: var(--muted); font-size: 15px; grid-column: 1; }
 .articles .date { grid-column: 2; grid-row: 1; }
 
@@ -650,7 +652,7 @@ footer .links { display: flex; gap: 18px; }
       <h2>Articles</h2>
       <ul class="articles">
         <li>
-          <b>Benford’s Law: practical applications</b>
+          <b><a href="https://aira.org/pdf/journal/2020_v33_n4_v1.pdf" target="_blank" rel="noopener">Benford’s Law: practical applications</a></b>
           <span class="date">Dec 2020</span>
           <span class="where">AIRA Journal, Vol. 33 No. 4</span>
         </li>
@@ -660,12 +662,12 @@ footer .links { display: flex; gap: 18px; }
           <span class="where">Compliance &amp; Ethics Professional, Society of Corporate Compliance and Ethics</span>
         </li>
         <li>
-          <b>Benford’s Law still works</b>
+          <b><a href="https://www.acfe.com/fraud-magazine/all-issues/issue/article?s=2020-mayjune-benfords-law" target="_blank" rel="noopener">Benford’s Law still works</a></b>
           <span class="date">May/Jun 2020</span>
           <span class="where">Fraud Magazine, Association of Certified Fraud Examiners</span>
         </li>
         <li>
-          <b>UK Bribery Act 2010: an analysis of Section 7</b>
+          <b><a href="https://assets.hcca-info.org/Portals/1/PDF/Resources/Compliance_Ethics_Professional/scce-cep-2018-07.pdf" target="_blank" rel="noopener">UK Bribery Act 2010: an analysis of Section 7</a></b>
           <span class="date">Jul 2018</span>
           <span class="where">Compliance &amp; Ethics Professional, Society of Corporate Compliance and Ethics</span>
         </li>
