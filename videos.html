@@ -125,13 +125,12 @@ footer a { color: #c9d2df; margin-left: 16px; }
       <h2>Next in the series</h2>
       <p class="lead">Recorded and on their way, two a week.</p>
       <ul class="soon">
-        <li><b>A café sells 2,000 coffees a month and makes nothing. Why?</b><span>Unit economics</span></li>
-        <li><b>Taj Hotels: revenue up 26%, EBITDA up 40%. How?</b><span>Operating leverage</span></li>
-        <li><b>Tata Steel: why shareholders feel a 10% fall as 14%</b><span>Financial leverage</span></li>
-        <li><b>$150 billion from Indians abroad. Does it matter?</b><span>India&rsquo;s remittances</span></li>
-        <li><b>When an army mobilises, who makes money?</b><span>The seen and the unseen</span></li>
-        <li><b>Same rupee, different return</b><span>Government spending and growth</span></li>
-        <li><b>Why a bank won&rsquo;t fund your startup</b><span>Risk capital</span></li>
+        <li><b>One dollar or the dustbin</b><span>Singapore · Sunk costs and relevant costing</span></li>
+        <li><b>Hotel rooms: selling nights, owning hours</b><span>Singapore · Product versioning and capacity</span></li>
+        <li><b>The retail price that changes every minute</b><span>Dynamic pricing</span></li>
+        <li><b>The billable hour that disappeared</b><span>Professional services and AI</span></li>
+        <li><b>AT1 bonds: equity dressed as a bond</b><span>Bank capital and risk</span></li>
+        <li><b>Gold loans: the hidden mathematics of financial risk</b><span>Collateral and procyclicality</span></li>
       </ul>
       <p class="note">For information and education only. Not investment advice. Views are personal.</p>
     </div>
@@ -148,24 +147,29 @@ footer a { color: #c9d2df; margin-left: 16px; }
 <script>
 /* To add a video: add one line to the right series below, newest first. id = the 11-character YouTube ID. */
 /* Videos with a designed cover saved in /covers/<id>.jpg */
-var COVERS = ["3X6w8VBz4nM","6qvcDk5jEjQ","GtRp894dS48","0nAM7SHZAUY","4eK-DnUQgBQ","3cfrHdAB17Y","foS9BBcQeIc","IWyiAcPuB4s"];
+var COVERS = ["AANrERKAV_I","RGnGfzwpLLE","vjvL6y7nQjo","3X6w8VBz4nM","6qvcDk5jEjQ","GtRp894dS48","0nAM7SHZAUY","4eK-DnUQgBQ","3cfrHdAB17Y","foS9BBcQeIc","IWyiAcPuB4s"];
 var SERIES = [
-  { id: "how-it-makes-money", name: "How it makes money", lead: "The economics behind everyday businesses.", videos: [
+  { id: "economics-of-time", name: "The economics of time: lessons from Singapore", lead: "Everyday observations from a week in Singapore, and the finance behind them. How time decides costs, the value of stock, and what can be sold.", videos: [
+    { id: "AANrERKAV_I", t: "The taxi driver’s break-even clock", d: "Operating leverage and break-even: which costs arrive every morning?" }
+  ]},
+  { id: "how-it-makes-money", name: "How it makes money", lead: "The economics behind everyday businesses: what each unit earns, and what each asset returns.", videos: [
+    { id: "RGnGfzwpLLE", t: "One tower, two returns", d: "Capital productivity: why the second tenant matters more than the first." },
+    { id: "vjvL6y7nQjo", t: "The software that earns less when it works better", d: "Pricing models: when AI makes per-user pricing work against the seller." },
     { id: "idesyb4kw4I", t: "Why a busy café can still make nothing", d: "Unit economics: what each cup leaves behind." }
   ]},
   { id: "markets", name: "Business and markets", lead: "How profits, losses and share prices really connect.", videos: [
-    { id: "6qvcDk5jEjQ", t: "Profits up 10%, market down 8%. Both true." },
-    { id: "GtRp894dS48", t: "When a loss isn’t quite a loss" }
+    { id: "6qvcDk5jEjQ", t: "Profits up 10%, market down 8%. Both true.", d: "Earnings versus expectations." },
+    { id: "GtRp894dS48", t: "When a loss isn’t quite a loss", d: "Accounting losses versus economic losses." }
   ]},
   { id: "risk", name: "Fraud, risk and controls", lead: "Thinking clearly about risk, probability and judgement.", videos: [
     { id: "3X6w8VBz4nM", t: "99% accurate. Only 9% of alerts are real.", d: "Why a near-perfect fraud test still raises mostly false alarms." },
-    { id: "IWyiAcPuB4s", t: "Should AI decide your doubtful-debt provision?" }
+    { id: "IWyiAcPuB4s", t: "Should AI decide your doubtful-debt provision?", d: "Judgement, models and accountability." }
   ]},
   { id: "india", name: "India’s economy", lead: "The numbers behind the headlines.", videos: [
-    { id: "0nAM7SHZAUY", t: "India grows at 7%, so why is GDP $2,750 a head?" },
-    { id: "foS9BBcQeIc", t: "Rupee: Asia’s top 3 or worst year? Both." },
-    { id: "4eK-DnUQgBQ", t: "RBI’s 20% rule: less currency risk, or just moved?" },
-    { id: "3cfrHdAB17Y", t: "The rate hike is the easy part. Watch your EMI." }
+    { id: "3cfrHdAB17Y", t: "The rate hike is the easy part. Watch your EMI.", d: "How policy rates reach household budgets." },
+    { id: "4eK-DnUQgBQ", t: "RBI’s 20% rule: less currency risk, or just moved?", d: "Where currency risk ends up." },
+    { id: "foS9BBcQeIc", t: "Rupee: Asia’s top 3 or worst year? Both.", d: "Reading currency performance." },
+    { id: "0nAM7SHZAUY", t: "India grows at 7%, so why is GDP $2,750 a head?", d: "Growth rates versus income levels." }
   ]},
   { id: "conversations", name: "Conversations and reflections", lead: "Interviews and personal notes.", videos: [
     { id: "h7UWnZHb13Y", t: "How the modern CFO strategises, hires and handles uncertainty", d: "Interview with BW CFO World." },
