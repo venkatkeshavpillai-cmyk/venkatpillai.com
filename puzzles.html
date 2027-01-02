@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money puzzles, worked through · Venkat Pillai</title>
+<meta name="description" content="Everyday business puzzles with the numbers worked through by Venkat Pillai, Group CFO (CA · CPA · FCMA · CGMA · CFE): operating leverage, sunk costs, unit economics, pricing, fraud tests and more. For students, teachers and finance leaders.">
+<meta property="og:title" content="Money puzzles, worked through · Venkat Pillai">
+<meta property="og:description" content="A taxi, a bakery bun, a mobile tower, a café. The finance behind everyday business, with the numbers worked through.">
+<meta property="og:url" content="https://venkatpillai.com/puzzles.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://venkatpillai.com/og-card_2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://venkatpillai.com/puzzles.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Money puzzles · Understanding Money and Business", "url": "https://venkatpillai.com/puzzles.html", "author": {"@type": "Person", "name": "Venkat Pillai", "url": "https://venkatpillai.com/", "jobTitle": "Group CFO", "sameAs": ["https://www.linkedin.com/in/venkatpillai/", "https://www.youtube.com/@venkatkeshavpillai"]}, "hasPart": [{"@type": "Article", "headline": "Why does a taxi driver say the first five hours are for the car?", "url": "https://venkatpillai.com/puzzles.html#taxi-break-even", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Operating leverage"}, {"@type": "Article", "headline": "Is a bakery losing money when it sells a bun for half price at closing time?", "url": "https://venkatpillai.com/puzzles.html#bakery-one-dollar", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Sunk costs"}, {"@type": "Article", "headline": "Why is the second tenant on a mobile tower worth more than the first?", "url": "https://venkatpillai.com/puzzles.html#tower-two-tenants", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Capital productivity"}, {"@type": "Article", "headline": "Why can AI make a software company earn less when its product works better?", "url": "https://venkatpillai.com/puzzles.html#ai-per-seat-pricing", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Pricing models"}, {"@type": "Article", "headline": "Just because a business can charge more, should it?", "url": "https://venkatpillai.com/puzzles.html#dynamic-pricing-trust", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Pricing and trust"}, {"@type": "Article", "headline": "Why can a busy café sell 2,000 coffees a month and still make nothing?", "url": "https://venkatpillai.com/puzzles.html#cafe-unit-economics", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Unit economics"}, {"@type": "Article", "headline": "How can a 99% accurate fraud test produce mostly false alarms?", "url": "https://venkatpillai.com/puzzles.html#fraud-test-false-alarms", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "Probability and controls"}, {"@type": "Article", "headline": "Does it matter what Indian households borrow for?", "url": "https://venkatpillai.com/puzzles.html#household-debt-emi", "author": {"@type": "Person", "name": "Venkat Pillai"}, "about": "India's economy"}]}</script>
+<style>
+:root { --navy:#13294b; --navy-deep:#0c1c35; --ink:#1d2733; --muted:#5b6573; --paper:#fbfaf8; --surface:#fff; --rule:#e3e6ea; --brass:#a8803f; --brass-soft:#f4ecdf;
+  --display:"Newsreader",Georgia,serif; --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif; color-scheme:light; }
+* { box-sizing:border-box; } html { scroll-behavior:smooth; } html,body { margin:0; }
+body { background:var(--paper); color:var(--ink); font-family:var(--body); font-size:17px; line-height:1.65; -webkit-font-smoothing:antialiased; }
+a { color:var(--navy); text-underline-offset:3px; }
+:focus-visible { outline:2px solid var(--brass); outline-offset:3px; border-radius:3px; }
+.wrap { max-width:760px; margin:0 auto; padding:0 24px; }
+.top { background:var(--navy-deep); color:#fff; }
+.top .wrap { max-width:1040px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding-top:16px; padding-bottom:16px; }
+.mark { font-family:var(--display); font-size:20px; font-weight:500; color:#fff; text-decoration:none; }
+.top nav { display:flex; gap:22px; flex-wrap:wrap; font-size:15px; }
+.top nav a { color:#c9d2df; text-decoration:none; } .top nav a:hover,.top nav a[aria-current] { color:#fff; }
+.top nav a.li { border:1px solid var(--brass); color:#fff; padding:2px 10px; border-radius:3px; }
+.intro { background:var(--navy); color:#fff; } .intro .wrap { padding-top:64px; padding-bottom:56px; }
+.eyebrow { font-size:13px; letter-spacing:.16em; text-transform:uppercase; color:var(--brass); font-weight:600; margin:0 0 10px; }
+.intro h1 { font-family:var(--display); font-weight:500; font-size:clamp(34px,6vw,52px); line-height:1.08; margin:0 0 16px; text-wrap:balance; }
+.intro p { color:#c9d2df; margin:0 0 14px; }
+.toc { background:var(--surface); border-bottom:1px solid var(--rule); } .toc .wrap { padding-top:32px; padding-bottom:32px; }
+.toc ol { margin:0; padding-left:22px; } .toc li { margin:6px 0; }
+.pz { padding:48px 0; border-bottom:1px solid var(--rule); scroll-margin-top:16px; }
+.tag { font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--brass); font-weight:600; margin:0 0 8px; }
+.pz h2 { font-family:var(--display); font-weight:500; font-size:clamp(26px,4vw,32px); line-height:1.2; color:var(--navy); margin:0 0 16px; text-wrap:balance; }
+.pz p { margin:0 0 14px; }
+.ask { background:var(--brass-soft); border-left:3px solid var(--brass); padding:12px 16px; border-radius:4px; }
+.links { font-size:15px; }
+.cta { padding:48px 0; } .cta h2 { font-family:var(--display); font-weight:500; color:var(--navy); margin:0 0 12px; }
+.note { color:var(--muted); font-size:14px; }
+footer { background:var(--navy-deep); color:#c9d2df; font-size:14px; }
+footer .wrap { max-width:1040px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-top:24px; padding-bottom:24px; }
+footer a { color:#c9d2df; margin-left:16px; }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="mark" href="/">Venkat Pillai</a>
+  <nav aria-label="Site">
+    <a href="/">Home</a><a href="/speaking.html">Speaking</a><a href="/videos.html">Videos</a><a href="/puzzles.html" aria-current="page">Puzzles</a><a href="/#contact">Contact</a>
+    <a class="li" href="https://www.linkedin.com/in/venkatpillai/" target="_blank" rel="noopener">LinkedIn</a>
+  </nav>
+</div></header>
+<main>
+  <div class="intro"><div class="wrap">
+    <p class="eyebrow">Understanding Money and Business</p>
+    <h1>Money puzzles, worked through</h1>
+    <p>A taxi, a bakery bun, a mobile tower, a café. Each puzzle takes one everyday business, works through the numbers, and ends with a question a CFO should ask.</p>
+    <p>Written versions of the short videos, for anyone who would rather read than watch. Teachers are welcome to use them in class with a link back to this page.</p>
+  </div></div>
+  <nav class="toc" aria-label="Puzzles"><div class="wrap"><p class="eyebrow">In this collection</p><ol><li><a href="#taxi-break-even">Why does a taxi driver say the first five hours are for the car?</a></li><li><a href="#bakery-one-dollar">Is a bakery losing money when it sells a bun for half price at closing time?</a></li><li><a href="#tower-two-tenants">Why is the second tenant on a mobile tower worth more than the first?</a></li><li><a href="#ai-per-seat-pricing">Why can AI make a software company earn less when its product works better?</a></li><li><a href="#dynamic-pricing-trust">Just because a business can charge more, should it?</a></li><li><a href="#cafe-unit-economics">Why can a busy café sell 2,000 coffees a month and still make nothing?</a></li><li><a href="#fraud-test-false-alarms">How can a 99% accurate fraud test produce mostly false alarms?</a></li><li><a href="#household-debt-emi">Does it matter what Indian households borrow for?</a></li></ol></div></nav>
+  <div class="wrap">
+    <article class="pz" id="taxi-break-even">
+  <p class="tag">01 · Operating leverage</p>
+  <h2>Why does a taxi driver say the first five hours are for the car?</h2>
+  <p>A Singapore taxi driver told me the first five hours he drives for the car, and after that he drives for his family.</p><p>Say the daily rental is S$110. He earns about S$35 an hour and spends S$5 on fuel, so each hour leaves S$30. Nearly four hours go just to cover the rental. Add quiet hours and other costs, and five sounds right.</p><p>Once the rental is paid, almost every extra dollar is his. That is operating leverage: a fixed cost that arrives every morning, whether or not the customers do.</p><p>Two drivers sharing one taxi, one by day and one by night, split that cost and run the asset for more hours. Same car, better economics.</p>
+  <p class="ask"><b>The question for a CFO:</b> Which of your costs arrive every morning, whether or not your customers do?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/AANrERKAV_I" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#taxi-break-even">Link to this puzzle</a></p>
+</article><article class="pz" id="bakery-one-dollar">
+  <p class="tag">02 · Sunk costs</p>
+  <h2>Is a bakery losing money when it sells a bun for half price at closing time?</h2>
+  <p>A bun that sells for over S$2 during the day goes for S$1 at nine at night.</p><p>By then the flour, butter and the baker&#x27;s time are already spent. Those are sunk costs. The real choice is no longer S$1 or S$2. It is S$1 or the dustbin. If selling it costs less than a dollar, the discount adds to profit.</p><p>The trap is that regular customers learn to wait. Then full-price buyers become discount buyers, and today&#x27;s stock problem becomes tomorrow&#x27;s pricing problem.</p><p>The most important decision was made at six in the morning: how many buns to bake.</p>
+  <p class="ask"><b>The question for a CFO:</b> What in your business loses value simply because time passes?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/JZ12YE74XKE" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#bakery-one-dollar">Link to this puzzle</a></p>
+</article><article class="pz" id="tower-two-tenants">
+  <p class="tag">03 · Capital productivity</p>
+  <h2>Why is the second tenant on a mobile tower worth more than the first?</h2>
+  <p>Take an illustrative tower costing ₹30 lakh. One telecom company pays ₹4 lakh a year in rent. Running costs are ₹1 lakh, leaving ₹3 lakh, a 10% operating yield on the investment.</p><p>A second operator adds its antennas. Another ₹4 lakh of rent, and only about ₹50,000 of extra cost. The surplus rises to ₹6.5 lakh, nearly 22%.</p><p>Same steel, same land, more than double the yield. But the return also depends on whether tenants pay. A large tower company once had to provide over ₹2,000 crore against dues from a single customer.</p><p>In capital-heavy businesses, the asset is half the story. How fully it is used, and who pays for it, is the other half.</p>
+  <p class="ask"><b>The question for a CFO:</b> How many tenants does your most expensive asset really have?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/RGnGfzwpLLE" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#tower-two-tenants">Link to this puzzle</a></p>
+</article><article class="pz" id="ai-per-seat-pricing">
+  <p class="tag">04 · Pricing models</p>
+  <h2>Why can AI make a software company earn less when its product works better?</h2>
+  <p>A support-software company charges ₹2,000 per user a month. A client with 20 support staff pays ₹40,000.</p><p>The software adds AI that answers 60% of customer questions without a human. The client cuts paid seats from 20 to 8, and the bill falls to ₹16,000.</p><p>The better the product works, the less it earns from per-user pricing. One answer is to charge for work completed: some AI support agents charge around a dollar for each problem they resolve.</p><p>That also moves part of the buyer&#x27;s software bill from fixed to variable, tied to outcomes rather than headcount.</p>
+  <p class="ask"><b>The question for a CFO:</b> Does your pricing reward the customer&#x27;s results, or their headcount?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/vjvL6y7nQjo" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#ai-per-seat-pricing">Link to this puzzle</a></p>
+</article><article class="pz" id="dynamic-pricing-trust">
+  <p class="tag">05 · Pricing and trust</p>
+  <h2>Just because a business can charge more, should it?</h2>
+  <p>Digital shelf labels and algorithms now let a retailer change thousands of prices in minutes.</p><p>Walmart says customers in the same store pay the same price, and rejects automatic surge pricing. Costco keeps margins thin and earns from membership fees; over 92% of its US and Canadian members renewed in 2025.</p><p>An algorithm can find what one customer will pay today. But a customer who feels treated unfairly can take years of future spending elsewhere.</p><p>It is the profit on one transaction against the value of the whole relationship.</p>
+  <p class="ask"><b>The question for a CFO:</b> Will the customer who paid today&#x27;s price come back tomorrow?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/oC2AzHnxZy4" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#dynamic-pricing-trust">Link to this puzzle</a></p>
+</article><article class="pz" id="cafe-unit-economics">
+  <p class="tag">06 · Unit economics</p>
+  <h2>Why can a busy café sell 2,000 coffees a month and still make nothing?</h2>
+  <p>A coffee sells for ₹200 on a delivery app. Beans, milk and the cup cost ₹50, the app takes ₹50, and a discount to win the order costs ₹30. Each cup leaves ₹70.</p><p>Rent and staff are ₹1.4 lakh a month, so the café needs 2,000 cups, about 67 a day, just to break even.</p><p>Offer a bigger discount to grow faster and each cup leaves ₹40. Break-even jumps to 3,500 cups.</p><p>Growth only helps if each sale makes money. Sell at a loss and more volume just means bigger losses.</p>
+  <p class="ask"><b>The question for a CFO:</b> Before asking how fast a business grows, ask what each unit earns.</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/idesyb4kw4I" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#cafe-unit-economics">Link to this puzzle</a></p>
+</article><article class="pz" id="fraud-test-false-alarms">
+  <p class="tag">07 · Probability and controls</p>
+  <h2>How can a 99% accurate fraud test produce mostly false alarms?</h2>
+  <p>Suppose 1 in 1,000 transactions is fraudulent, and a test catches 99% of frauds while wrongly flagging 1% of genuine ones.</p><p>Out of 100,000 transactions, 100 are fraud and the test flags 99 of them. But it also flags 1% of the 99,900 genuine ones, about 999.</p><p>So of roughly 1,100 alerts, only 99 are real. About 9%.</p><p>When the thing you are looking for is rare, even an excellent test mostly raises false alarms. The base rate matters as much as the accuracy.</p>
+  <p class="ask"><b>The question for a CFO:</b> How many of your exception reports are worth the time it takes to clear them?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/3X6w8VBz4nM" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#fraud-test-false-alarms">Link to this puzzle</a></p>
+</article><article class="pz" id="household-debt-emi">
+  <p class="tag">08 · India&#x27;s economy</p>
+  <h2>Does it matter what Indian households borrow for?</h2>
+  <p>Of every ₹100 households borrow, only about ₹26 goes into homes. Around ₹58 is personal loans, credit cards, vehicles and gold loans.</p><p>A home loan buys an asset. A consumer loan buys something used up, which does not earn the money to repay it.</p><p>That works while incomes rise and rates fall. The risk is rarely one loan. It is three or four small ones stacked together when a job or income wobbles.</p><p>Banks are healthy and most borrowers can pay. The personal test is simple: is your EMI growing slower than your salary?</p>
+  <p class="ask"><b>The question for a CFO:</b> What are you borrowing for?</p>
+  <p class="links"><a href="https://www.youtube.com/shorts/3cfrHdAB17Y" target="_blank" rel="noopener">Watch the 1-minute video</a> · <a href="#household-debt-emi">Link to this puzzle</a></p>
+</article>
+    <section class="cta">
+      <h2>Have a puzzle for me?</h2>
+      <p>If there is a number in the news, or in your business, that doesn't add up, <a href="/#contact">send it to me</a>. I take one on in a future video.</p>
+      <p>I also take these puzzles into classrooms and executive programmes as longer case sessions. <a href="/speaking.html">See talks and teaching</a>.</p>
+      <p class="note">Figures are illustrative unless a source is named. For information and education only. Not investment advice. Views are personal.</p>
+    </section>
+  </div>
+</main>
+<footer><div class="wrap">
+  <span>© 2027 Venkat Pillai · Dubai · Bengaluru · Kochi</span>
+  <span><a href="/">Home</a><a href="/videos.html">Videos</a><a href="https://www.youtube.com/@venkatkeshavpillai" target="_blank" rel="noopener">YouTube</a></span>
+</div></footer>
+<script data-goatcounter="https://venkatpillai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
